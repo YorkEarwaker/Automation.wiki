@@ -1,12 +1,13 @@
 Welcome to the Automation wiki!
 
-To start with software and systems.
+To start with software and systems. In regard to togaf layers, business, data, application, technology.
 
-<todo: break out to sperate wiki page?>
-* DataOps, 
-* DevOps,
-* DevSecOps,
-* CCA,
-* CICD
-* IaC
+Organisation automation life cycle management
+* ArchOps, strategy, business
+* DataOps, information knowledge, data
+* DevOps, sofware, application
+* DevSecOps, security
+* CCA, systems, technology
+* CICD, all?
+* IaC, systems, technology
 * ...
