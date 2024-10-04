@@ -1,4 +1,4 @@
 
 CICD
 
-Jenkins
+Jenkins, WP, [WS](https://www.jenkins.io)
